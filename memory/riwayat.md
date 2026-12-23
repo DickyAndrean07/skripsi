@@ -9,5 +9,7 @@ Catatan dimulai dari Tahap 4 yang dapat ditelusuri melalui Git. Lihat [status pr
 | 4 | Restrukturisasi folder dan perbaikan tautan internal | [81808f0](https://github.com/DickyAndrean07/skripsi/commit/81808f01a24d63d6f0fb98abf79f0cc778b1d5a6) |
 | 5 | Delapan berkas konteks mencatat dua versi judul serta memisahkan peran Elo dan usulan Sugeno | [a206b20](https://github.com/DickyAndrean07/skripsi/commit/a206b203899b1876227c4addc824a884289974c2) |
 | 6 | Penyusunan status proyek, riwayat ruang kerja, dan agenda verifikasi empat celah prioritas P0 | [aabc184](https://github.com/DickyAndrean07/skripsi/commit/aabc184532765a93d93ea2ca216f785a744d1bae) |
+| 6.1 | Pelengkapan identitas pembimbing, kategori pertandingan, dan agenda pra-riset lintas chapter | [bafc35c](https://github.com/DickyAndrean07/skripsi/commit/bafc35ca2a680d5c87b625960675a4b93f61fd6f) |
+| 7 | Panduan agen untuk meninjau bukti, menjaga status keputusan, dan memeriksa perubahan repositori | [AGENTS.md](../AGENTS.md) |
 
 Penyusunan dokumentasi tidak mengubah status persetujuan metode. Lihat [keputusan penelitian](../00-konteks/keputusan.md) untuk dasar akademik setiap perubahan.
