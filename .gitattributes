@@ -1,0 +1,4 @@
+# Gunakan LF untuk catatan dan konfigurasi Git di semua sistem operasi.
+*.md text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf

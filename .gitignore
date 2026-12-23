@@ -1,0 +1,32 @@
+# Pengaturan lokal Obsidian dan tempat sampah vault
+/.obsidian/
+/.trash/
+
+# Berkas sementara sistem operasi dan Microsoft Office
+.DS_Store
+Thumbs.db
+Desktop.ini
+desktop.ini
+~$*
+*.asd
+*.wbk
+
+# Lingkungan dan cache Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Konfigurasi lokal dan basis data Zotero
+.env
+.env.*
+!.env.example
+zotero.sqlite*
+
+# Folder lokal untuk konversi, masukan privat, dan data mentah
+/tmp/
+/inbox/privat/
+/06-data/mentah/
+/06-data/raw/
+/06-data/privat/
