@@ -1,12 +1,12 @@
 # Status proyek skripsi
 
-Pembaruan 23 Desember 2026 · Tahap 9.2 · Catatan otomatis
+Pembaruan 23 Desember 2026 · Tahap 9.2c · Catatan otomatis
 
 Struktur repositori dan delapan berkas konteks sudah tersedia. Penelitian masih dalam tahap perencanaan. Mulai dari [gambaran umum](../00-konteks/gambaran-umum.md) dan [keputusan penelitian](../00-konteks/keputusan.md). Perubahan ruang kerja tercatat di [riwayat](riwayat.md).
 
 ## Kesiapan ruang kerja
 
-Pengguna melaporkan bahwa [skill proyek](../README.md) terpanggil sesuai prompt. Pemanggilan manual lewat perintah garis miring belum terverifikasi. Buka [dasbor](../DASHBOARD.md) untuk melanjutkan [uji pencatatan lokal](../.agents/TESTS.md).
+Pengguna melaporkan bahwa [skill proyek](../README.md) terpanggil sesuai prompt. Pemanggilan manual lewat perintah garis miring belum terverifikasi. Berdasarkan [laporan uji lokal](riwayat.md), keempat skenario pencatatan lulus. Prioritas sebelum Bab II adalah menelaah literatur Elo dan Fuzzy Sugeno, lalu memeriksa relevansi PK01–PK13. Lihat [dasbor](../DASHBOARD.md).
 
 ## Posisi penelitian
 

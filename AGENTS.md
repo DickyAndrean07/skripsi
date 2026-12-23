@@ -36,6 +36,8 @@ Load only the skill required for the requested output. For broader work, sequenc
 
 For example, check a paper's evidence before synthesizing it, then audit claims after drafting or editing. Evaluate a proposed test with methodology-eval and run calculations on supplied observations with data-analysis. Use the [local test plan](.agents/TESTS.md) when verifying activation.
 
+For supervision, check [both assigned advisers](00-konteks/identitas.md). Attribute attendance, feedback and approval individually only when evidenced. For prior checks consult [history](memory/riwayat.md) and the relevant index. Distinguish a past pass from a check not rerun this session.
+
 ## Finish
 
-Report the changed paths, checks actually performed, unresolved questions, and Git state you could verify. Never claim that a local checkout has synchronized solely because a remote branch changed.
+Limit routine progress reporting to two short lines total, separate from the substantive answer. Expand only for requested audits or important blockers. Report the changed paths, checks actually performed, unresolved questions, and Git state you could verify. Never claim that a local checkout has synchronized solely because a remote branch changed.

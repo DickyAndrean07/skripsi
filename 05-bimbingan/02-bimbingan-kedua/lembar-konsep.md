@@ -3,7 +3,10 @@
 **Program Studi:** S1 Teknik Informatika, Universitas Muhammadiyah Gresik  
 **Nama / NIM:** M. Dicky Andrean / 230602070  
 **Kelas:** B-PG 23  
-**Dosen Pembimbing:** Pak Farid  
+**Pembimbing 1** — Farid Sukmana, S.Kom., M.MT.  
+**Pembimbing 2** — Putri Aisyiyah Rakhma Devi, S.Pd., M.Kom.
+
+[Penetapan pembimbing](../../00-konteks/identitas.md) tidak menunjukkan kehadiran atau persetujuan atas draf ini.
 **Status:** Draf pembaruan konsep metode (pasca-masukan bimbingan pertama & temuan lapangan terbaru)
 
 ---

@@ -18,5 +18,8 @@ Catatan dimulai dari Tahap 4 yang dapat ditelusuri melalui Git. Lihat [status pr
 | 9 | Implementasi lima skill P1 dan dua skill P2, pemeriksaan metadata skill, dan alat hitung lokal. Aktivasi Antigravity menunggu uji lokal. | [Skenario pengujian](../.agents/TESTS.md) |
 | 9.1 | Audit lokal versi [8b73cb2](https://github.com/DickyAndrean07/skripsi/commit/8b73cb23ea8dfe0b0e3e36c67f9bd147017b75ad). Penambahan pemeriksaan kapitalisasi label dan uji jumlah observasi dengan skor seri. | [Panduan analisis](../.agents/skills/data-analysis/SKILL.md) |
 | 9.2 | Pencatatan otomatis dan dasbor Obsidian. Uji lokal masih terbuka. | [Jurnal](jurnal/2026-12-23.md) |
+| 9.2a | Laporan agen lokal pada `c0e53da` mencatat 222 tautan valid dan 13/13 pasangan metadata Zotero cocok. | [Indeks](../02-referensi/README.md) |
+| 9.2b | Berdasarkan laporan pengguna dan agen lokal, pencatatan otomatis, pencegahan duplikasi, kelanjutan sesi dan permintaan tanpa penyimpanan lulus. | [Skenario](../.agents/TESTS.md) |
+| 9.2c | Perjelas hasil pemeriksaan terdahulu, identitas kedua pembimbing dan batas dua baris untuk laporan rutin. | [Aturan kerja](../AGENTS.md) |
 
 Penyusunan dokumentasi tidak mengubah status persetujuan metode. Lihat [keputusan penelitian](../00-konteks/keputusan.md) untuk dasar akademik setiap perubahan.

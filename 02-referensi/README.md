@@ -1,6 +1,6 @@
 # Referensi skripsi
 
-Zotero menyimpan metadata kerja dan PDF. [Daftar acuan PancoKuy](metadata/pancokuy.json) berisi 13 rekaman CSL JSON yang disusun dari bahan impor proposal lama. Daftar ini belum dicocokkan dengan ekspor aktual Zotero. Status sebagai anggota koleksi tidak berarti sebuah artikel sudah ditelaah atau dipilih untuk dikutip.
+Zotero menyimpan metadata kerja dan PDF. [Daftar acuan PancoKuy](metadata/pancokuy.json) berisi 13 rekaman CSL JSON yang disusun dari bahan impor proposal lama. Pada Tahap 9.2a di `c0e53da`, agen lokal melaporkan 13 dari 13 pasangan cocok dengan ekspor Zotero dan kode keluar 0. Hasil ini berlaku untuk ekspor yang diperiksa saat itu. Ulangi pemeriksaan setelah ekspor atau indeks berubah. Status sebagai anggota koleksi tidak berarti sebuah artikel sudah ditelaah atau dipilih untuk dikutip.
 
 ## Indeks koleksi 99 - Legacy PancoKuy
 
