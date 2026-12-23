@@ -1,6 +1,6 @@
 # Daftar Celah Rencana Skripsi
 
-Dokumen kerja ini menampung pertanyaan, risiko, dan rancangan pengujian yang **belum terjawab atau belum diverifikasi** dari telaah kritis rencana skripsi. Sumber rencana saat ini: [CATATAN_SKRIPSI.md](CATATAN_SKRIPSI.md). Acuan akademik: [BUKU PANDUAN SKRIPSI 2025.pdf](BUKU%20PANDUAN%20SKRIPSI%202025.pdf).
+Dokumen kerja ini menampung pertanyaan, risiko, dan rancangan pengujian yang **belum terjawab atau belum diverifikasi** dari telaah kritis rencana skripsi. Sumber rencana saat ini: [CATATAN_SKRIPSI.md](../99-arsip/catatan-skripsi-lama.md). Acuan akademik: [BUKU PANDUAN SKRIPSI 2025.pdf](../99-arsip/panduan-skripsi-2025.pdf).
 
 **Aturan pemindahan:** jangan menyalin dugaan atau usulan di bawah ke `CATATAN_SKRIPSI.md` sebagai fakta/keputusan. Setelah suatu celah terjawab, catat bukti, tanggal, dan pihak yang mengonfirmasi di sini; baru pindahkan hasil yang telah pasti ke bagian yang relevan dalam catatan utama. Simpan keterbatasan yang masih berlaku secara jujur.
 

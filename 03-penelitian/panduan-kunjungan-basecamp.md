@@ -2,7 +2,7 @@
 
 **Status:** draf pertanyaan untuk dibawa ke ketua ISPF Surabaya–Sidoarjo, wasit/senior, dan beberapa atlet.  
 **Tujuan:** menguji kelayakan skripsi pencatatan supermatch dan pemeringkatan Elo, bukan meminta narasumber memilih rumus algoritma.  
-**Acuan kerja:** [CATATAN_SKRIPSI.md](CATATAN_SKRIPSI.md), [CELAH_RENCANA_SKRIPSI.md](CELAH_RENCANA_SKRIPSI.md), dan [laporan telaah proposal lama](LAPORAN_TELAAH_PROPOSAL_LAMA_PANCOKUY.md).
+**Acuan kerja:** [CATATAN_SKRIPSI.md](../99-arsip/catatan-skripsi-lama.md), [CELAH_RENCANA_SKRIPSI.md](celah-penelitian.md), dan [laporan telaah proposal lama](../99-arsip/telaah-proposal-lama-pancokuy.md).
 
 ## Cara memakai panduan sebagai anggota aktif ISPF
 

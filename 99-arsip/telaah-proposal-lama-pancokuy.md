@@ -2,7 +2,7 @@
 
 **Tanggal telaah:** 16 November 2026  
 **Sumber:** repositori [`DickyAndrean07/proposal-pancoKuy`](https://github.com/DickyAndrean07/proposal-pancoKuy), cabang `main`, commit [`b59ac202fdcc6f988289559f2b22d31d4b4ccebc`](https://github.com/DickyAndrean07/proposal-pancoKuy/commit/b59ac202fdcc6f988289559f2b22d31d4b4ccebc).  
-**Pembanding:** [CATATAN_SKRIPSI.md](CATATAN_SKRIPSI.md) dan [CELAH_RENCANA_SKRIPSI.md](CELAH_RENCANA_SKRIPSI.md).  
+**Pembanding:** [CATATAN_SKRIPSI.md](catatan-skripsi-lama.md) dan [CELAH_RENCANA_SKRIPSI.md](../03-penelitian/celah-penelitian.md).  
 **Status:** laporan pemetaan bahan lama; bukan bukti bahwa celah skripsi baru sudah tertutup.
 
 ## Kesimpulan utama
@@ -67,7 +67,7 @@ Perbedaan di atas **bukan bukti bahwa satu versi salah**: dokumen lama bertangga
 | **E2.1 / D3.1** — hasil dan wasit | Pembedaan awal sparring/supermatch. | Aturan formal hasil akhir, status wasit admin terdaftar, verifikasi, dan otorisasi entri. |
 | **D3.3–D3.6 / T4.1–T4.6** — rancangan dan uji | Pola ERD akun/profil/event dan tabel skenario uji. | Desain entitas pertandingan serta mutasi Elo, transaksi dan audit, kasus uji hasil, dan evaluasi data nyata. |
 
-**Tidak ada butir pada [CELAH_RENCANA_SKRIPSI.md](CELAH_RENCANA_SKRIPSI.md) yang otomatis dapat ditandai selesai hanya dari proposal lama.** Proposal itu memberi petunjuk dan instrumen awal, bukan konfirmasi terbaru dari pihak ISPF atau dataset pertandingan.
+**Tidak ada butir pada [CELAH_RENCANA_SKRIPSI.md](../03-penelitian/celah-penelitian.md) yang otomatis dapat ditandai selesai hanya dari proposal lama.** Proposal itu memberi petunjuk dan instrumen awal, bukan konfirmasi terbaru dari pihak ISPF atau dataset pertandingan.
 
 ## Langkah paling bernilai berikutnya
 

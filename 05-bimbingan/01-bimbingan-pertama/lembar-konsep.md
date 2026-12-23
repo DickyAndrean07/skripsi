@@ -33,4 +33,4 @@ Pengumpulan data baru direncanakan secara prospektif pada sesi rutin atau event 
 1. Apakah masalah, judul kerja, dan cakupan uji Surabaya–Sidoarjo layak untuk skripsi S1? Perlukah nama ISPF dicantumkan di judul atau cukup dijelaskan sebagai sumber data dan tempat uji?
 2. Bagaimana batas minimum pengujian Elo yang diharapkan jika data historis belum terstruktur?
 
-*Dokumen pendukung internal: [CATATAN_SKRIPSI.md](CATATAN_SKRIPSI.md) dan [CELAH_RENCANA_SKRIPSI.md](CELAH_RENCANA_SKRIPSI.md).*
+*Dokumen pendukung internal: [CATATAN_SKRIPSI.md](../../99-arsip/catatan-skripsi-lama.md) dan [CELAH_RENCANA_SKRIPSI.md](../../03-penelitian/celah-penelitian.md).*
