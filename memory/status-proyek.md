@@ -1,8 +1,12 @@
 # Status proyek skripsi
 
-Pembaruan 23 Desember 2026 · Tahap 6 · Dokumentasi ruang kerja
+Pembaruan 23 Desember 2026 · Tahap 7.7 · Panduan agen
 
 Struktur repositori dan delapan berkas konteks sudah tersedia. Penelitian masih dalam tahap perencanaan. Mulai dari [gambaran umum](../00-konteks/gambaran-umum.md) dan [keputusan penelitian](../00-konteks/keputusan.md). Perubahan ruang kerja tercatat di [riwayat](riwayat.md).
+
+## Pengujian berikutnya
+
+Tahap 7.8 menunggu uji lokal di sesi baru Antigravity. Periksa aktivasi otomatis dan manual tiga [skill proyek](../AGENTS.md), termasuk permintaan campuran, dalam mode baca saja. Pastikan hasil menyebutkan bukti dan tidak mengubah keputusan penelitian.
 
 ## Posisi penelitian
 

@@ -14,6 +14,11 @@ This repository supports an undergraduate Informatics thesis at Universitas Muha
 - The current study focuses on ISPF Surabaya and Sidoarjo. Separate the Elo leaderboard from the proposed Fuzzy Sugeno opponent recommendations. Check the decision record for later changes before applying these assumptions.
 - A new title in a consultation draft does not establish approval. If evidence conflicts, state what differs, cite both records, and keep the disputed point open. Continue work that does not depend on it.
 - Do not fabricate references, respondents, match results, consultations, signatures, or approvals. Keep personal data out of examples and public reports.
+- Never use PancoKuy coursework prose as the student's writing sample or personal style model. Field notes may inform research if their provenance and verification status are preserved. Separate personal observations from independent interviews.
+
+## Project skills
+
+Choose by deliverable. Use [supervisor-meeting](.agents/skills/supervisor-meeting/SKILL.md) for agendas and feedback, [methodology-eval](.agents/skills/methodology-eval/SKILL.md) for the student's design, and [paper-analysis](.agents/skills/paper-analysis/SKILL.md) for source evidence. Load supporting material only as needed. For mixed tasks establish evidence first, evaluate the design second and prepare meeting questions last. Default to chat for these tasks.
 
 ## Finish
 
