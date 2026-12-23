@@ -19,6 +19,8 @@ Read [scope](../../../00-konteks/batasan.md), [methodology](../../../00-konteks/
 - `caseOnlyDifferences` counts mismatches such as “Layak” versus “layak” that become equal after lowercasing. Report these separately. Check the codebook before recoding a working copy and document any transformation. Preserve raw data.
 - `tiedRows` counts observations sharing a score in each series. A pair and a triple contribute five rows in two groups. A null Spearman value means at least one series has constant ranks.
 
+The output restrictions above govern the formal deliverable. Apply [session rules](../../session.md) separately for automatic progress notes.
+
 ## Verification
 
 - Recompute one example independently and reconcile counts with raw and excluded rows.

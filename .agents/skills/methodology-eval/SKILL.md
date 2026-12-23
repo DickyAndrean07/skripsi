@@ -14,11 +14,13 @@ Read [project decisions](../../../00-konteks/keputusan.md), [methodology](../../
 
 Default to chat. Only save a requested review in 03-penelitian/ or 07-pengujian/. Do not update research decisions, change parameters, or generate external figures in this workflow.
 
+The output restrictions above govern the formal deliverable. Apply [session rules](../../session.md) separately for automatic progress notes.
+
 ## Verification
 
 - Can the reader reproduce each calculation and find the source of each assumption? Separate numerical results from unvalidated category cutoffs.
 - Have you distinguished software correctness, expert agreement and predictive performance? Check ties and separation of tuning and test cases where applicable.
 - Label draft parameters and missing evidence. Remove identifying data and leave project decisions unchanged.
-- Return chat only unless a file was requested. Check the permitted destination before saving.
+- Return the formal deliverable in chat only unless a file was requested. Check the permitted destination before saving.
 
 [Sources and notices](../../THIRD-PARTY-NOTICES.md)

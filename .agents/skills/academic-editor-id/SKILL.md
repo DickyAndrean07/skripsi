@@ -12,6 +12,8 @@ Use the supplied text, [glossary](../../../00-konteks/glosarium.md) and [evidenc
 3. Compare revised claims against the source sentence by sentence. Keep uncertain wording when evidence is uncertain. Flag possible scientific errors separately instead of silently correcting them.
 4. Return the edited passage and brief notes on substantive ambiguities in Indonesian. Respect requests for clean copy. Only save a requested revision in the manuscript area, preserving the original unless an in-place edit was requested.
 
+The output restrictions above govern the formal deliverable. Apply [session rules](../../session.md) separately for automatic progress notes.
+
 ## Verification
 
 - Compare numbers, notation, qualifiers, negation and citation scope before and after.

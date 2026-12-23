@@ -13,13 +13,15 @@ Choose the mode from the requested deliverable. Use the relevant portion of the 
 - **record** — Require actual feedback for minutes. If only an agenda exists, return a blank capture form and identify missing evidence. Attribute each comment separately to Pembimbing 1, Pembimbing 2 or an unidentified speaker. Preserve disagreement and link each decision to a page, timestamp or note. Keep proposals DRAF and unresolved facts BELUM TERVERIFIKASI. Use TERKONFIRMASI or DITOLAK only with evidence and scope.
 - **follow-up** — Reconcile prior tasks before adding any. Record the expected revision, owner, deadline, evidence and completion check. Mark unspecified owners or dates “belum ditentukan”. Never infer that work was completed.
 
-Return the result in chat. Save only when asked under 05-bimbingan/<session>/. During record or follow-up, change decision, gap or memory records only with actual meeting evidence and specific user authorization. Never send messages or create tickets as part of this workflow.
+Return the result in chat. Save only when asked under 05-bimbingan/<session>/. During record or follow-up, change decision or gap records only with actual meeting evidence and specific user authorization. Never send messages or create tickets as part of this workflow.
+
+The output restrictions above govern the formal deliverable. Apply [session rules](../../session.md) separately for automatic progress notes.
 
 ## Verification
 
 - Does each decision have a source, speaker and scope? Keep the proposed title and Sugeno method DRAF until a documented decision changes their status.
 - Did you separate the adviser roster from attendance and distinguish unanswered questions from feedback?
 - Are unknown owners and deadlines explicit? Omit private details and confirm that preparation changed no decision records.
-- Return chat only unless a file was requested. Check the permitted destination before saving.
+- Return the formal deliverable in chat only unless a file was requested. Check the permitted destination before saving.
 
 [Sources and notices](../../THIRD-PARTY-NOTICES.md)

@@ -17,5 +17,6 @@ Catatan dimulai dari Tahap 4 yang dapat ditelusuri melalui Git. Lihat [status pr
 | 7.8e–8 | Penambahan daftar periksa tiga skill, penyelarasan acuan pra-riset, panduan utama, dan audit tautan internal | [Panduan repositori](../README.md) |
 | 9 | Implementasi lima skill P1 dan dua skill P2, pemeriksaan metadata skill, dan alat hitung lokal. Aktivasi Antigravity menunggu uji lokal. | [Skenario pengujian](../.agents/TESTS.md) |
 | 9.1 | Audit lokal versi [8b73cb2](https://github.com/DickyAndrean07/skripsi/commit/8b73cb23ea8dfe0b0e3e36c67f9bd147017b75ad). Penambahan pemeriksaan kapitalisasi label dan uji jumlah observasi dengan skor seri. | [Panduan analisis](../.agents/skills/data-analysis/SKILL.md) |
+| 9.2 | Pencatatan otomatis dan dasbor Obsidian. Uji lokal masih terbuka. | [Jurnal](jurnal/2026-12-23.md) |
 
 Penyusunan dokumentasi tidak mengubah status persetujuan metode. Lihat [keputusan penelitian](../00-konteks/keputusan.md) untuk dasar akademik setiap perubahan.

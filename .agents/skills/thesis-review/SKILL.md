@@ -14,6 +14,8 @@ Read [research guidance](../../research.md), [decisions](../../../00-konteks/kep
 
 Respond in chat by default. Save only a requested review in 04-naskah/ separately from the manuscript.
 
+The output restrictions above govern the formal deliverable. Apply [session rules](../../session.md) separately for automatic progress notes.
+
 ## Verification
 
 - Link each finding to a passage and an observable condition for resolution.

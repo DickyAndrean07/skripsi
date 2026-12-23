@@ -19,6 +19,8 @@ For a local checkout, inspect the branch, HEAD, working tree, and relevant diff.
 
 Preserve original evidence and raw data. Use anonymized working copies. Avoid committing identifiable responses, private chats, or participant contact details. Remove an empty placeholder when its directory gains tracked content.
 
+Apply [session rules](session.md) for automatic progress notes even when the deliverable stays in chat.
+
 ## Verify and hand off
 
 - Review the diff for unintended changes. Check relative links from the containing file, including case and heading anchors when present. For numeric changes, reproduce the relevant calculations or state what remains untested.

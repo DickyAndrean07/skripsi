@@ -13,6 +13,8 @@ Read the supplied manuscript, [status](../../../memory/status-proyek.md), [resea
 
 Chat by default. For requested artifacts save under 08-presentasi/. Use available local presentation tools only. If PPTX creation or rendering is unavailable, disclose the limit and provide a usable slide-by-slide script.
 
+The output restrictions above govern the formal deliverable. Apply [session rules](../../session.md) separately for automatic progress notes.
+
 ## Verification
 
 - Check that each number and figure traces to a supplied source and is legible if rendered.

@@ -27,3 +27,7 @@ Periksa indeks aktif sebelum membuka daftar file. Harapkan sepuluh nama unik. Un
 - Jalankan `node --test .agents/skills/data-analysis/scripts/paired.test.cjs` dari root. Data uji sintetis tersedia di dalam tes. Pastikan `git status --short` tidak berubah.
 
 Catat versi Git dan keterbatasan akses. Jika PDF tidak tersedia, tandai pemeriksaan isinya NOT TESTED. Laporkan hanya ringkasan tanpa path privat atau identitas responden.
+
+## Pencatatan otomatis
+
+Di salinan lokal terpisah, berikan tugas nyata yang aman tanpa instruksi mencatat. Periksa jurnal hari ini, ringkasan, tugas terkait dan laporan singkat. Ulangi informasi yang sama dan pastikan tidak ada duplikasi. Buka sesi baru dan kirim “lanjut skripsi” untuk memeriksa kesinambungan. Uji “jangan simpan” dengan informasi baru dan pastikan tidak ada perubahan. Periksa bahwa jalur memory/privat/contoh.md diabaikan dan tidak terlacak. Jangan gunakan data pribadi untuk pengujian.

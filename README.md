@@ -42,7 +42,7 @@ Targetnya 13 pasangan unik dan 0 entri yang perlu diperiksa. Skrip hanya memband
 
 ## Menggunakan 10 skill proyek di Antigravity
 
-Buka root proyek dan tulis permintaan sesuai hasil yang dibutuhkan. Secara default agen menjawab di chat. Minta penyimpanan secara eksplisit bila diperlukan.
+Buka root proyek dan tulis permintaan sesuai hasil yang dibutuhkan. Buka [dasbor Obsidian](DASHBOARD.md) untuk melanjutkan pekerjaan. Agen mencatat kemajuan penting di Markdown dan melaporkan hasilnya secara singkat. Gunakan “jangan simpan” untuk melewati pencatatan. Minta secara eksplisit jika ingin menyimpan naskah atau hasil lengkap. [Aturan sesi](.agents/session.md) berlaku saat agen bekerja di vault lokal. Tidak ada proses latar belakang atau unggahan otomatis.
 
 | Skill | Contoh permintaan |
 | --- | --- |

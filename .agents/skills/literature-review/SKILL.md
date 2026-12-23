@@ -14,6 +14,8 @@ Read the [research question](../../../00-konteks/permasalahan.md), [current deci
 
 Default to chat. Save requested public summaries only under 02-referensi/ or 03-penelitian/. Keep Zotero and the legacy index unchanged.
 
+The output restrictions above govern the formal deliverable. Apply [session rules](../../session.md) separately for automatic progress notes.
+
 ## Verification
 
 - Reconcile screened, excluded, pending and included counts when reporting a search.

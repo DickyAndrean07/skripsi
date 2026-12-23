@@ -14,6 +14,8 @@ Read [research guidance](../../research.md) and the [bibliography index](../../.
 
 Chat only by default. Save an expressly requested audit under 02-referensi/ without raw exports, private URLs or full passages. Never alter live Word citation fields or Zotero records.
 
+The output restrictions above govern the formal deliverable. Apply [session rules](../../session.md) separately for automatic progress notes.
+
 ## Verification
 
 - Report identity, substantive support and formatting separately.

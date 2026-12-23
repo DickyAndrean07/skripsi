@@ -12,6 +12,8 @@ Read [decisions](../../../00-konteks/keputusan.md), [scope](../../../00-konteks/
 3. For missing data supply a labeled structure or a question to resolve. Never convert a proposed evaluation into a finding. Never imitate PancoKuy coursework prose. Use citation-validation for substantive checks.
 4. Return draft and unresolved evidence separately. Save only on request in 04-naskah/ or 09-luaran/ as appropriate. Preserve originals and Word fields.
 
+The output restrictions above govern the formal deliverable. Apply [session rules](../../session.md) separately for automatic progress notes.
+
 ## Verification
 
 - Match each question to an objective, method and intended evidence.

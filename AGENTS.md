@@ -2,6 +2,10 @@
 
 This repository supports an undergraduate Informatics thesis at Universitas Muhammadiyah Gresik. Write thesis material and progress reports in Indonesian. Keep agent instructions in English unless the user requests another language.
 
+## Automatic notes
+
+For every thesis task, follow [session rules](.agents/session.md) before starting and before replying. Save meaningful progress directly in the local Obsidian vault without waiting for a reminder. Respect no-write requests. Skill output limits apply to formal deliverables. Report verified saves briefly in Indonesian.
+
 ## Start with the current question
 
 1. For project work, read [current status](memory/status-proyek.md) and [research decisions](00-konteks/keputusan.md). For a request to continue, check [workspace history](memory/riwayat.md) and the current Git revision. Distinguish proposed tasks from completed ones.
@@ -18,7 +22,7 @@ This repository supports an undergraduate Informatics thesis at Universitas Muha
 
 ## Project skills
 
-Choose by deliverable. Use [supervisor-meeting](.agents/skills/supervisor-meeting/SKILL.md) for agendas and feedback, [methodology-eval](.agents/skills/methodology-eval/SKILL.md) for the student's design, and [paper-analysis](.agents/skills/paper-analysis/SKILL.md) for source evidence. Load supporting material only as needed. For mixed tasks establish evidence first, evaluate the design second and prepare meeting questions last. Default to chat for these tasks.
+Choose by deliverable. Use [supervisor-meeting](.agents/skills/supervisor-meeting/SKILL.md) for agendas and feedback, [methodology-eval](.agents/skills/methodology-eval/SKILL.md) for the student's design, and [paper-analysis](.agents/skills/paper-analysis/SKILL.md) for source evidence. Load supporting material only as needed. For mixed tasks establish evidence first, evaluate the design second and prepare meeting questions last. Return formal results in chat unless requested otherwise.
 
 Load only the skill required for the requested output. For broader work, sequence the applicable steps and preserve evidence between them.
 
