@@ -19,7 +19,7 @@ function paired(rows) {
   if (!Array.isArray(rows) || rows.length < 2) throw Error('Perlu minimal dua pasangan.');
   const ids = new Set();
   const labeled = rows.some(r => r && ('modelLabel' in Object(r) || 'expertLabel' in Object(r)));
-  let matches = 0;
+  let matches = 0, caseOnlyDifferences = 0;
   for (const r of rows) {
     if (!r || typeof r.id !== 'string' || !r.id.trim() || ids.has(r.id.trim()))
       throw Error('ID kosong atau ganda. Pisahkan data per pakar.');
@@ -28,7 +28,10 @@ function paired(rows) {
     if (labeled) {
       if (![r.modelLabel, r.expertLabel].every(v => typeof v === 'string' && v.trim()))
         throw Error('Lengkapi kedua label pada semua pasangan.');
-      if (r.modelLabel.trim() === r.expertLabel.trim()) matches++;
+      const model = r.modelLabel.trim();
+      const expert = r.expertLabel.trim();
+      if (model === expert) matches++;
+      else if (model.toLowerCase() === expert.toLowerCase()) caseOnlyDifferences++;
     }
   }
   const n = rows.length;
@@ -44,6 +47,7 @@ function paired(rows) {
   }
   return { n, tiedRows: { model: a.tiedRows, expert: b.tiedRows },
     spearman: aa && bb ? ab / Math.sqrt(aa * bb) : null,
+    caseOnlyDifferences: labeled ? caseOnlyDifferences : null,
     exactAgreement: labeled ? { matches, fraction: matches / n } : null };
 }
 

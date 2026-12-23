@@ -1,12 +1,12 @@
 # Status proyek skripsi
 
-Pembaruan 23 Desember 2026 · Tahap 9 · Pengujian skill lanjutan
+Pembaruan 23 Desember 2026 · Tahap 9.1 · Verifikasi Jalur A
 
 Struktur repositori dan delapan berkas konteks sudah tersedia. Penelitian masih dalam tahap perencanaan. Mulai dari [gambaran umum](../00-konteks/gambaran-umum.md) dan [keputusan penelitian](../00-konteks/keputusan.md). Perubahan ruang kerja tercatat di [riwayat](riwayat.md).
 
 ## Kesiapan ruang kerja
 
-Sepuluh [skill proyek](../README.md) tersedia di repositori. Pengguna melaporkan aktivasi otomatis tiga skill P0 pada versi `c46f4a4` dan registrasi ketiganya diperiksa kembali pada `87977e5`. Aktivasi tujuh skill P1 dan P2 di Antigravity serta perintah manual masih perlu dibuktikan melalui [uji lokal](../.agents/TESTS.md).
+Sepuluh [skill proyek](../README.md) tersedia di repositori. Pengguna melaporkan aktivasi otomatis tiga skill P0 pada versi `c46f4a4` dan registrasi ketiganya diperiksa kembali pada `87977e5`. Pada `8b73cb2`, Antigravity melaporkan 13 pasangan Zotero cocok, 175 tautan internal valid, dan 9 tes numerik lulus. Tujuh skill tambahan telah disimulasikan dengan membaca instruksinya. Registrasi serta aktivasi otomatis tujuh skill baru di sesi baru dan perintah manual masih perlu dibuktikan melalui [uji lokal](../.agents/TESTS.md).
 
 Prioritas saat ini adalah menuntaskan pengujian Jalur A. Agenda pra-riset dan bimbingan tetap tersedia di bawah untuk tahap penelitian berikutnya.
 

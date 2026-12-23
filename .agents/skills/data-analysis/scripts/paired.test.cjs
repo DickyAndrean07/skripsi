@@ -29,3 +29,19 @@ for (const [name, bad] of [
   bad(rows);
   assert.throws(() => paired(rows));
 });
+
+test('flag case-only differences without recoding exact agreement', () => {
+  const rows = make([1, 2, 3], [1, 2, 3]);
+  const labels = [[' Layak ', 'layak'], [' Cukup ', 'Cukup'], ['Baik', 'Buruk']];
+  rows.forEach((r, i) => { [r.modelLabel, r.expertLabel] = labels[i]; });
+  const out = paired(rows);
+  assert.equal(out.caseOnlyDifferences, 1);
+  assert.deepEqual(out.exactAgreement, {matches: 1, fraction: 1 / 3});
+  assert.equal(out.spearman, 1);
+  assert.equal(rows[0].modelLabel, ' Layak ');
+});
+test('count tied rows independently for each series', () => {
+  const out = paired(make([1, 1, 2, 2, 2, 3], [4, 4, 4, 5, 6, 7]));
+  assert.deepEqual(out.tiedRows, {model: 5, expert: 3});
+  assert.equal(out.caseOnlyDifferences, null);
+});

@@ -13,6 +13,12 @@ Read [scope](../../../00-konteks/batasan.md), [methodology](../../../00-konteks/
 4. For paired scores, use the optional [Node.js helper](scripts/paired.cjs) per expert. Run from project root with node .agents/skills/data-analysis/scripts/paired.cjs <local-json-path>. Input is an array of at least two objects with unique string id, finite numeric model and expert, and optional string modelLabel and expertLabel on every row or none. Larger scores must mean the same direction. Example row: {"id":"p1","model":72.5,"expert":4,"modelLabel":"B","expertLabel":"B"}. Never infer thresholds from test outcomes.
 5. Report in Indonesian the data status, retained sample, transformations, formula, result and limitations. Keep association separate from agreement. Only save explicitly requested anonymized summaries under 07-pengujian/.
 
+## Interpret paired results
+
+- `exactAgreement` compares labels after trimming outer whitespace. Matching is case-sensitive. A null result means labels were absent.
+- `caseOnlyDifferences` counts mismatches such as “Layak” versus “layak” that become equal after lowercasing. Report these separately. Check the codebook before recoding a working copy and document any transformation. Preserve raw data.
+- `tiedRows` counts observations sharing a score in each series. A pair and a triple contribute five rows in two groups. A null Spearman value means at least one series has constant ranks.
+
 ## Verification
 
 - Recompute one example independently and reconcile counts with raw and excluded rows.
