@@ -12,6 +12,8 @@ Catatan dimulai dari Tahap 4 yang dapat ditelusuri melalui Git. Lihat [status pr
 | 6.1 | Pelengkapan identitas pembimbing, kategori pertandingan, dan agenda pra-riset lintas chapter | [bafc35c](https://github.com/DickyAndrean07/skripsi/commit/bafc35ca2a680d5c87b625960675a4b93f61fd6f) |
 | 7 | Panduan agen untuk meninjau bukti, menjaga status keputusan, dan memeriksa perubahan repositori | [AGENTS.md](../AGENTS.md) |
 | 7.3–7.4 | Konfigurasi Git dan Obsidian serta pemeriksaan 13 referensi Zotero berdasarkan laporan lokal | [Indeks referensi](../02-referensi/README.md) |
-| 7.5–7.7 | Seleksi, tinjauan independen, dan implementasi tiga skill P0. Uji aktivasi lokal masih terbuka. | [Panduan agen](../AGENTS.md) |
+| 7.5–7.7 | Seleksi, tinjauan independen, dan implementasi tiga skill P0. | [Panduan agen](../AGENTS.md) |
+| 7.8 | Registrasi dan aktivasi otomatis dilaporkan berhasil di Antigravity. Perintah manual belum diuji. | [Versi yang diuji](https://github.com/DickyAndrean07/skripsi/commit/c46f4a45b0a5ce237b1813769b68edc666bef684) |
+| 7.8e–8 | Penambahan daftar periksa tiga skill, penyelarasan acuan pra-riset, panduan utama, dan audit tautan internal | [Panduan repositori](../README.md) |
 
 Penyusunan dokumentasi tidak mengubah status persetujuan metode. Lihat [keputusan penelitian](../00-konteks/keputusan.md) untuk dasar akademik setiap perubahan.

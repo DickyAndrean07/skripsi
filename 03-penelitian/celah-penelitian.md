@@ -1,8 +1,8 @@
 # Daftar Celah Rencana Skripsi
 
-Dokumen kerja ini menampung pertanyaan, risiko, dan rancangan pengujian yang **belum terjawab atau belum diverifikasi** dari telaah kritis rencana skripsi. Sumber rencana saat ini: [CATATAN_SKRIPSI.md](../99-arsip/catatan-skripsi-lama.md). Acuan akademik: [BUKU PANDUAN SKRIPSI 2025.pdf](../99-arsip/panduan-skripsi-2025.pdf).
+Dokumen kerja ini menampung pertanyaan, risiko, dan rancangan pengujian yang **belum terjawab atau belum diverifikasi** dari telaah kritis rencana skripsi. Gunakan [keputusan penelitian](../00-konteks/keputusan.md) dan [pedoman skripsi 2026](../01-pedoman/panduan-skripsi-2026.pdf) sebagai acuan aktif. [Catatan lama](../99-arsip/catatan-skripsi-lama.md) menyimpan riwayat usulan.
 
-**Aturan pemindahan:** jangan menyalin dugaan atau usulan di bawah ke `CATATAN_SKRIPSI.md` sebagai fakta/keputusan. Setelah suatu celah terjawab, catat bukti, tanggal, dan pihak yang mengonfirmasi di sini; baru pindahkan hasil yang telah pasti ke bagian yang relevan dalam catatan utama. Simpan keterbatasan yang masih berlaku secara jujur.
+**Pembaruan bukti** — Catat jawaban, tanggal, dan pihak yang mengonfirmasi di sini. Perbarui konteks penelitian hanya untuk hal yang telah dipastikan sesuai lingkup buktinya. Pertahankan keterbatasan yang masih berlaku dan biarkan arsip historis tetap utuh.
 
 **Status:** `[ ]` terbuka; `[x]` terjawab dan terdokumentasi. Urutan prioritas: **P0** menentukan kelayakan penelitian, **P1** menentukan rancangan metode, **P2** menyempurnakan cakupan.
 
@@ -99,4 +99,4 @@ Gunakan redaksi netral dan beri definisi singkat sparring/supermatch sebelum per
 
 ### Catatan penyelesaian
 
-Saat menandai satu butir `[x]`, tambahkan di bawah butir itu: **jawaban/keputusan**, **sumber bukti atau nama pihak yang mengonfirmasi**, **tanggal**, dan **bagian `CATATAN_SKRIPSI.md` yang diperbarui**. Jika jawabannya hanya asumsi kerja, biarkan butir terbuka.
+Saat menandai satu butir `[x]`, tambahkan di bawah butir itu: **jawaban/keputusan**, **sumber bukti atau nama pihak yang mengonfirmasi**, **tanggal**, dan **tautan ke bagian `00-konteks/` yang diperbarui bila relevan**. Jika jawabannya hanya asumsi kerja, biarkan butir terbuka.

@@ -12,4 +12,11 @@ Use [research guidance](../../research.md) and the [reference index](../../../02
 3. Use the [reading note](assets/reading-note-template.md) selectively. For each substantive claim give printed page or PDF page, section and table or figure where applicable. Verify units and denominators against the page. Distinguish author claims, your interpretation and applicability to ISPF. Never transfer outcomes across domains without evidence.
 4. Report in Indonesian in chat. On explicit save requests, write only an original, concise note in 02-referensi/catatan/ with relative Markdown links. Exclude full text, private paths, local Zotero URIs and contact details. Keep PDFs, metadata and Zotero read-only. Never write to the private inbox or access zotero.sqlite.
 
+## Verification
+
+- Can every reported finding be located on a page you actually read? Disclose unreadable sections and metadata conflicts.
+- Keep the authors' conclusions separate from your interpretation and the limits of transfer to ISPF.
+- Exclude private paths, local identifiers and full-text copies. Confirm that the source and Zotero remain unchanged.
+- Return chat only unless a file was requested. Check the permitted destination before saving.
+
 [Sources and notices](../../THIRD-PARTY-NOTICES.md)

@@ -1,17 +1,19 @@
 # Status proyek skripsi
 
-Pembaruan 23 Desember 2026 · Tahap 7.7 · Panduan agen
+Pembaruan 23 Desember 2026 · Tahap 8 · Dokumentasi dan audit ruang kerja
 
 Struktur repositori dan delapan berkas konteks sudah tersedia. Penelitian masih dalam tahap perencanaan. Mulai dari [gambaran umum](../00-konteks/gambaran-umum.md) dan [keputusan penelitian](../00-konteks/keputusan.md). Perubahan ruang kerja tercatat di [riwayat](riwayat.md).
 
-## Pengujian berikutnya
+## Kesiapan ruang kerja
 
-Tahap 7.8 menunggu uji lokal di sesi baru Antigravity. Periksa aktivasi otomatis dan manual tiga [skill proyek](../AGENTS.md), termasuk permintaan campuran, dalam mode baca saja. Pastikan hasil menyebutkan bukti dan tidak mengubah keputusan penelitian.
+Ketiga [skill proyek](../AGENTS.md) terdaftar di Antigravity. Pengguna melaporkan aktivasi otomatis berhasil pada pengujian versi `c46f4a4`. Perintah manual dengan awalan `/` belum diverifikasi. Setelah pembaruan daftar periksa, gunakan [contoh tugas](../README.md) untuk uji ulang bila perlu.
+
+Prioritas penelitian berikutnya adalah menyiapkan pertanyaan bimbingan dan mengumpulkan bukti pra-riset. Bedakan hasil perhitungan Sugeno dari keputusan tentang interval kategori skor.
 
 ## Posisi penelitian
 
 - **TERKONFIRMASI** — Fokus uji coba di ISPF Surabaya dan Sidoarjo. Rancangan menggunakan Elo standar untuk papan peringkat. Hanya hasil akhir supermatch yang diwasiti admin terdaftar sebagai wasit sistem yang memengaruhi rating.
-- **DRAF** — [Judul kedua](../00-konteks/identitas.md), rekomendasi lawan dengan Fuzzy Sugeno, dan [rancangan pengujiannya](../00-konteks/metodologi.md) menunggu pembahasan dengan Pak Farid.
+- **DRAF** — [Judul kedua](../00-konteks/identitas.md), rekomendasi lawan dengan Fuzzy Sugeno, dan [rancangan pengujiannya](../00-konteks/metodologi.md) menunggu pembahasan dengan pembimbing.
 - **BELUM TERVERIFIKASI** — Ketersediaan data dan besarnya dampak masalah di lapangan masih perlu dibuktikan.
 - **DITOLAK** — Gunakan status ini hanya jika ada keputusan penolakan yang terdokumentasi. Alternatif yang belum dipilih tetap terbuka.
 

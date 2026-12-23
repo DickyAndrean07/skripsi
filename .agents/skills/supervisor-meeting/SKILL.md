@@ -15,4 +15,11 @@ Choose the mode from the requested deliverable. Use the relevant portion of the 
 
 Return the result in chat. Save only when asked under 05-bimbingan/<session>/. During record or follow-up, change decision, gap or memory records only with actual meeting evidence and specific user authorization. Never send messages or create tickets as part of this workflow.
 
+## Verification
+
+- Does each decision have a source, speaker and scope? Keep the proposed title and Sugeno method DRAF until a documented decision changes their status.
+- Did you separate the adviser roster from attendance and distinguish unanswered questions from feedback?
+- Are unknown owners and deadlines explicit? Omit private details and confirm that preparation changed no decision records.
+- Return chat only unless a file was requested. Check the permitted destination before saving.
+
 [Sources and notices](../../THIRD-PARTY-NOTICES.md)
