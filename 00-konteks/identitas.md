@@ -1,6 +1,6 @@
 # Identitas skripsi
 
-**TERKONFIRMASI** berdasarkan lembar bimbingan
+**TERKONFIRMASI** berdasarkan lembar bimbingan dan konfirmasi mahasiswa
 
 | Keterangan | Data |
 | --- | --- |
@@ -8,8 +8,12 @@
 | NIM | 230602070 |
 | Kelas | B-PG 23 |
 | Program studi | S1 Teknik Informatika, Universitas Muhammadiyah Gresik |
-| Pembimbing | Pak Farid |
+| Topik | Rekayasa Perangkat Lunak (RPL) |
+| Pembimbing 1 | Farid Sukmana, S.Kom., M.MT. |
+| Pembimbing 2 | Putri Aisyiyah Rakhma Devi, S.Pd., M.Kom. |
 | Studi kasus | ISPF Surabaya dan Sidoarjo |
+
+Sumber penetapan pembimbing — Mahasiswa mengonfirmasi kedua nama pada 23 Desember 2026 melalui cuplikan daftar pembimbing Prodi Teknik Informatika UMG, baris 14 (NIM 230602070). Gelar Pembimbing 2 berlanjut di halaman berikutnya.
 
 ## Riwayat judul kerja
 

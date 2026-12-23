@@ -8,6 +8,10 @@
 
 ## DRAF
 
+Rancangan papan peringkat memisahkan tangan kanan dan kiri untuk kelas `-65 kg`, `-75 kg`, dan `+75 kg`. Laga lintas kelas yang sah diusulkan memperbarui rating Openweight untuk tangan yang dipertandingkan saja. Rating kelas berat masing-masing atlet tetap.
+
+Jika kedua pihak menyepakati batas berat khusus (Catchweight), konfirmasikan terlebih dahulu dampaknya pada rating. Belum ada keputusan untuk membuat papan peringkat Catchweight tersendiri. Lihat [glosarium](glosarium.md).
+
 Untuk rekomendasi, saring calon lawan berdasarkan tangan yang sama dan kelas berat yang sesuai sebelum menghitung skor. Konfirmasikan aturan kelas terbuka dan penggunaan filter wilayah kepada pengurus.
 
 Validasi pakar menilai kecocokan pasangan menurut pakar. Penilaian tersebut tidak membuktikan bahwa sistem dapat memprediksi pemenang atau mencegah cedera.

@@ -22,6 +22,12 @@ Gunakan [panduan kunjungan](../03-penelitian/panduan-kunjungan-basecamp.md). Emp
 | B1.4 | Konfirmasikan aturan peringkat lintas chapter | Contoh keputusan untuk pertandingan atlet Surabaya melawan atlet luar wilayah, termasuk siapa yang memperoleh rating |
 | B1.6 | Bandingkan jawaban survei dengan catatan laga dan keterangan wasit | Jumlah responden per peran, temuan yang konsisten, perbedaan, dan batas generalisasi |
 
+## Agenda Masalah 2 — Pemilihan lawan lintas chapter
+
+- [ ] **BELUM TERVERIFIKASI** — Susun, uji keterbacaan, lalu sebarkan kuesioner pra-riset enam pertanyaan. Tanyakan pengalaman mencari lawan lintas chapter, frekuensi kesulitan, informasi yang tersedia, dan cara memilih pasangan. Beri ruang untuk jawaban tanpa kendala. Pisahkan hasil per peran dan chapter, lalu cocokkan dengan wawancara (B1.6).
+- [ ] **BELUM TERVERIFIKASI** — Tanyakan kesediaan 2–3 pakar ISPF, misalnya ketua chapter dan wasit senior. Catat peran, kesediaan, serta tahap yang dapat mereka ikuti.
+- [ ] **DRAF** — Jika Fuzzy Sugeno disetujui, minta pakar menelaah fungsi keanggotaan dan basis aturan. Untuk uji buta, gunakan pasangan yang tidak dipakai menyusun aturan. Minta penilaian mandiri sebelum memperlihatkan skor sistem dan catat bila penilai juga ikut menyusun aturan.
+
 ## Bimbingan berikutnya
 
 Bawa [lembar konsep kedua](../05-bimbingan/02-bimbingan-kedua/lembar-konsep.md). Tanyakan apakah rekomendasi lawan layak menjadi fokus utama, bagaimana pengalaman atlet dihitung, dan siapa yang dapat menilai kecocokan pasangan secara independen.

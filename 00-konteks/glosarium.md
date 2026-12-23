@@ -13,6 +13,16 @@
 | Faktor K | Parameter yang mengatur besarnya perubahan rating |
 | Peringkat | Posisi atlet setelah rating diurutkan dalam kelompoknya |
 
+## Kategori pertandingan
+
+Dalam [rancangan 24 November 2026](../99-arsip/catatan-skripsi-lama.md), tangan kanan dan kiri dicatat terpisah. Label berikut berlaku untuk rancangan studi kasus.
+
+- **Kelas berat** — `-65 kg` (ringan), `-75 kg` (menengah), dan `+75 kg` (berat).
+- **Openweight** — Kelas bebas untuk laga lintas kelas tanpa batas berat khusus.
+- **Catchweight** — Laga dengan batas berat khusus yang disepakati kedua pihak.
+
+Perlakuan rating mengikuti [rancangan batasan penelitian](batasan.md).
+
 ## Istilah dalam usulan DRAF
 
 - **Matchmaking** — Pemilihan calon lawan untuk atlet tertentu.
