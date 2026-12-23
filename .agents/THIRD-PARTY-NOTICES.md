@@ -124,3 +124,65 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+## Additional project skills
+
+The following procedures were selected and rewritten for the local workflow. No external scripts, author voice presets, API integrations or upstream runtimes are included. The K-Dense and Hermes notices above also apply to their additional sources below.
+
+- [K-Dense-AI/scientific-agent-skills · literature-review](https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/literature-review/SKILL.md)
+- [K-Dense-AI/scientific-agent-skills · citation-management](https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/citation-management/SKILL.md)
+- [K-Dense-AI/scientific-agent-skills · scientific-writing](https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/scientific-writing/SKILL.md)
+- [K-Dense-AI/scientific-agent-skills · statistical-analysis](https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/statistical-analysis/SKILL.md)
+- [K-Dense-AI/scientific-agent-skills · scientific-slides](https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/scientific-slides/SKILL.md)
+- [NousResearch/hermes-agent · arxiv](https://github.com/NousResearch/hermes-agent/blob/09fde50ca2cb6fd318ad544c228bac5b827ac048/skills/research/arxiv/SKILL.md)
+- [NousResearch/hermes-agent · grounded-citations](https://github.com/NousResearch/hermes-agent/blob/09fde50ca2cb6fd318ad544c228bac5b827ac048/skills/research/grounded-citations/SKILL.md)
+- [affaan-m/ecc · scientific-thinking-scholar-evaluation](https://github.com/affaan-m/ecc/blob/fb71ac273ddd59baddd127d96d90dc4b8381f7be/skills/scientific-thinking-scholar-evaluation/SKILL.md)
+- [adhiprib/humanizer-indonesia · humanizer-indonesia](https://github.com/adhiprib/humanizer-indonesia/blob/05231b5167d44f70e91acaaf66f94baa381d3d55/SKILL.md)
+
+```text
+MIT License
+
+Copyright (c) 2026 Affaan Mustafa
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+```text
+MIT License
+
+Copyright (c) 2026 Pribadi Mumpuni Adhi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```

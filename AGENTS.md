@@ -20,6 +20,18 @@ This repository supports an undergraduate Informatics thesis at Universitas Muha
 
 Choose by deliverable. Use [supervisor-meeting](.agents/skills/supervisor-meeting/SKILL.md) for agendas and feedback, [methodology-eval](.agents/skills/methodology-eval/SKILL.md) for the student's design, and [paper-analysis](.agents/skills/paper-analysis/SKILL.md) for source evidence. Load supporting material only as needed. For mixed tasks establish evidence first, evaluate the design second and prepare meeting questions last. Default to chat for these tasks.
 
+Load only the skill required for the requested output. For broader work, sequence the applicable steps and preserve evidence between them.
+
+- [literature-review](.agents/skills/literature-review/SKILL.md) for literature searches and synthesis.
+- [citation-validation](.agents/skills/citation-validation/SKILL.md) for claim and reference audits.
+- [academic-writing](.agents/skills/academic-writing/SKILL.md) for new evidence-based drafts.
+- [academic-editor-id](.agents/skills/academic-editor-id/SKILL.md) for language edits to existing Indonesian text.
+- [thesis-review](.agents/skills/thesis-review/SKILL.md) for chapter-level critique.
+- [data-analysis](.agents/skills/data-analysis/SKILL.md) for calculations on supplied observations.
+- [defense-prep](.agents/skills/defense-prep/SKILL.md) for slides and oral examination practice.
+
+For example, check a paper's evidence before synthesizing it, then audit claims after drafting or editing. Evaluate a proposed test with methodology-eval and run calculations on supplied observations with data-analysis. Use the [local test plan](.agents/TESTS.md) when verifying activation.
+
 ## Finish
 
 Report the changed paths, checks actually performed, unresolved questions, and Git state you could verify. Never claim that a local checkout has synchronized solely because a remote branch changed.

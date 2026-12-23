@@ -1,14 +1,14 @@
 # Status proyek skripsi
 
-Pembaruan 23 Desember 2026 · Tahap 8 · Dokumentasi dan audit ruang kerja
+Pembaruan 23 Desember 2026 · Tahap 9 · Pengujian skill lanjutan
 
 Struktur repositori dan delapan berkas konteks sudah tersedia. Penelitian masih dalam tahap perencanaan. Mulai dari [gambaran umum](../00-konteks/gambaran-umum.md) dan [keputusan penelitian](../00-konteks/keputusan.md). Perubahan ruang kerja tercatat di [riwayat](riwayat.md).
 
 ## Kesiapan ruang kerja
 
-Ketiga [skill proyek](../AGENTS.md) terdaftar di Antigravity. Pengguna melaporkan aktivasi otomatis berhasil pada pengujian versi `c46f4a4`. Perintah manual dengan awalan `/` belum diverifikasi. Setelah pembaruan daftar periksa, gunakan [contoh tugas](../README.md) untuk uji ulang bila perlu.
+Sepuluh [skill proyek](../README.md) tersedia di repositori. Pengguna melaporkan aktivasi otomatis tiga skill P0 pada versi `c46f4a4` dan registrasi ketiganya diperiksa kembali pada `87977e5`. Aktivasi tujuh skill P1 dan P2 di Antigravity serta perintah manual masih perlu dibuktikan melalui [uji lokal](../.agents/TESTS.md).
 
-Prioritas penelitian berikutnya adalah menyiapkan pertanyaan bimbingan dan mengumpulkan bukti pra-riset. Bedakan hasil perhitungan Sugeno dari keputusan tentang interval kategori skor.
+Prioritas saat ini adalah menuntaskan pengujian Jalur A. Agenda pra-riset dan bimbingan tetap tersedia di bawah untuk tahap penelitian berikutnya.
 
 ## Posisi penelitian
 

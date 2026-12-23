@@ -40,7 +40,7 @@ node 02-referensi/cek-zotero.cjs
 
 Targetnya 13 pasangan unik dan 0 entri yang perlu diperiksa. Skrip hanya membandingkan bidang metadata tertentu. Tinjau isi PDF sebelum mengutip. Baca [petunjuk pemeriksaan](02-referensi/README.md) untuk memahami selisih dan kode keluar.
 
-## Menggunakan tiga skill P0 di Antigravity
+## Menggunakan 10 skill proyek di Antigravity
 
 Buka root proyek dan tulis permintaan sesuai hasil yang dibutuhkan. Secara default agen menjawab di chat. Minta penyimpanan secara eksplisit bila diperlukan.
 
@@ -49,6 +49,15 @@ Buka root proyek dan tulis permintaan sesuai hasil yang dibutuhkan. Secara defau
 | [supervisor-meeting](.agents/skills/supervisor-meeting/SKILL.md) | Siapkan agenda bimbingan kedua. Pisahkan usulan saya dari keputusan pembimbing. |
 | [methodology-eval](.agents/skills/methodology-eval/SKILL.md) | Hitung ulang skor 72,5 dari lembar konsep kedua. Apa dasar pemberian label Layak? |
 | [paper-analysis](.agents/skills/paper-analysis/SKILL.md) | Telaah PK13 dari PDF lokal. Tunjukkan bukti halaman dan batas penerapannya pada penelitian panco. |
+| [literature-review](.agents/skills/literature-review/SKILL.md) | Bandingkan beberapa studi pemeringkatan atlet dan jelaskan batas penerapannya pada panco. |
+| [citation-validation](.agents/skills/citation-validation/SKILL.md) | Periksa apakah PK13 mendukung klaim bahwa sistem mampu memprediksi pemenang. |
+| [academic-writing](.agents/skills/academic-writing/SKILL.md) | Susun draf latar belakang dari bukti yang tersedia dan tandai klaim yang belum terverifikasi. |
+| [academic-editor-id](.agents/skills/academic-editor-id/SKILL.md) | Sunting paragraf ini tanpa mengubah angka, status DRAF, atau posisi sitasi. |
+| [thesis-review](.agents/skills/thesis-review/SKILL.md) | Telaah keselarasan rumusan masalah dan tujuan pada Bab I yang saya lampirkan. |
+| [data-analysis](.agents/skills/data-analysis/SKILL.md) | Hitung korelasi peringkat dan kesesuaian kategori per pakar dari data anonim terlampir. |
+| [defense-prep](.agents/skills/defense-prep/SKILL.md) | Simulasikan sempro. Ajukan satu pertanyaan dan tunggu jawaban saya. |
+
+Gunakan [skenario uji lokal](.agents/TESTS.md) untuk memeriksa pemilihan skill di sesi baru. Pengolahan pasangan skor memakai [skrip Node.js](.agents/skills/data-analysis/scripts/paired.cjs) tanpa paket tambahan. Skrip hanya membaca JSON lokal dan menampilkan ringkasan. Jangan masukkan data responden ke Git.
 
 Untuk tugas gabungan, periksa bukti artikel lebih dahulu, evaluasi metode, lalu susun pertanyaan bimbingan. Lihat [panduan penelitian](.agents/research.md), [alur penyuntingan](.agents/workflow.md), dan [atribusi sumber](.agents/THIRD-PARTY-NOTICES.md).
 

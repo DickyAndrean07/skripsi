@@ -15,5 +15,6 @@ Catatan dimulai dari Tahap 4 yang dapat ditelusuri melalui Git. Lihat [status pr
 | 7.5–7.7 | Seleksi, tinjauan independen, dan implementasi tiga skill P0. | [Panduan agen](../AGENTS.md) |
 | 7.8 | Registrasi dan aktivasi otomatis dilaporkan berhasil di Antigravity. Perintah manual belum diuji. | [Versi yang diuji](https://github.com/DickyAndrean07/skripsi/commit/c46f4a45b0a5ce237b1813769b68edc666bef684) |
 | 7.8e–8 | Penambahan daftar periksa tiga skill, penyelarasan acuan pra-riset, panduan utama, dan audit tautan internal | [Panduan repositori](../README.md) |
+| 9 | Implementasi lima skill P1 dan dua skill P2, pemeriksaan metadata skill, dan alat hitung lokal. Aktivasi Antigravity menunggu uji lokal. | [Skenario pengujian](../.agents/TESTS.md) |
 
 Penyusunan dokumentasi tidak mengubah status persetujuan metode. Lihat [keputusan penelitian](../00-konteks/keputusan.md) untuk dasar akademik setiap perubahan.
