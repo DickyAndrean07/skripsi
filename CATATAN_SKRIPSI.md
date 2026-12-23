@@ -102,6 +102,20 @@ Berdasarkan `BUKU PANDUAN SKRIPSI 2025.pdf`:
 
 Format pencatatan berkala untuk diskusi berikutnya:
 
+### [2026-12-21] - Evaluasi Ulang Arah Metode & Bukti Lapangan Grup WA (Belum Final Dospem)
+
+* **Temuan Lapangan Baru (Observasi Peneliti di Grup WA ISPF Surabaya & Sidoarjo):**
+  * Ritme bertanding atlet di lapangan rata-rata **1x supermatch per 1–2 bulan** (bisa sebulan sekali atau dua bulan sekali), sehingga kedalaman riwayat laga per atlet selama masa uji coba skripsi relatif terbatas.
+  * Pola terjadinya supermatch: **atlet saling janjian/menantang, dan kadang dipertemukan pengurus/admin** saat sesi atau event.
+  * Saat daftar calon lawan supermatch dari komunitas Gresik dikirim ke grup WA Surabaya & Sidoarjo, anggota kesulitan karena **tidak mengetahui wajah, kekuatan, rekor, maupun pengalaman** para petarung Gresik. Kendala serupa dialami atlet yang ingin mengajukan supermatch lintas chapter tanpa mengetahui rekor/pengalaman lawan.
+* **Rumusan Dua Masalah Utama yang Diusulkan:**
+  1. Pencatatan dan pemeringkatan hasil supermatch belum terstruktur (rekor, profil, dan *leaderboard* belum tersedia).
+  2. Belum ada dasar objektif untuk menentukan pasangan supermatch yang seimbang (baik saat atlet menantang maupun saat admin/event mempertemukan), terutama lintas chapter.
+* **Arah Metode yang Sedang Dikaji (Menggantikan Gagasan *Fuzzy K-Dinamis*):**
+  * Peneliti tidak berminat menempatkan Fuzzy pada *K-Dinamis* Elo, dan memilih menjajaki **Fuzzy Sugeno untuk Rekomendasi Lawan Tanding (*Matchmaking*)** sebagai metode inti skripsi.
+  * **Elo Rating standar** tetap diimplementasikan di dalam aplikasi web sebagai fitur *leaderboard* / penyedia skor kekuatan atlet (bukan fokus pengujian metode komparatif statistik).
+  * **Status:** Masih tahap diskusi dan penyempurnaan konsep; perlu dikonfirmasi ke Dosen Pembimbing (Pak Farid) dan diselaraskan dengan Bab 1 sebelum Sempro.
+
 ### [2026-11-26] - Masukan Bimbingan Awal dan Rencana Dua Opsi untuk Pertemuan Berikutnya
 
 * **Masukan Bimbingan Awal dari Dosen (Pak Farid):**
