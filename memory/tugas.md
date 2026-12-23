@@ -2,7 +2,12 @@
 
 ## Ruang kerja
 
-- [ ] Uji pencatatan dan kelanjutan sesi di Antigravity sesuai [panduan uji](../.agents/TESTS.md).
+- [x] Uji pencatatan otomatis, pencegahan duplikasi, kelanjutan sesi, dan permintaan tanpa penyimpanan di Antigravity sesuai [panduan uji](../.agents/TESTS.md) (lulus per [riwayat](riwayat.md) Tahap 9.2b–9.2c; pemanggilan manual perintah garis miring tetap **BELUM TERVERIFIKASI**).
+
+## Literatur dan referensi
+
+- [ ] Prioritaskan pencarian dan telaah literatur Elo Rating System (**TERKONFIRMASI**) serta Fuzzy Sugeno (**DRAF**) sebelum mulai menyusun Bab II.
+- [ ] Periksa kembali relevansi setiap referensi proposal PancoKuy lama (`PK01`–`PK13`) di [indeks referensi](../02-referensi/README.md) terhadap penelitian sekarang.
 
 ## Persiapan penelitian
 
