@@ -1,0 +1,13 @@
+# Riwayat ruang kerja
+
+Catatan dimulai dari Tahap 4 yang dapat ditelusuri melalui Git. Lihat [status proyek](status-proyek.md) untuk agenda aktif.
+
+## 23 Desember 2026
+
+| Tahap | Hasil | Rujukan |
+| --- | --- | --- |
+| 4 | Restrukturisasi folder dan perbaikan tautan internal | [81808f0](https://github.com/DickyAndrean07/skripsi/commit/81808f01a24d63d6f0fb98abf79f0cc778b1d5a6) |
+| 5 | Delapan berkas konteks mencatat dua versi judul serta memisahkan peran Elo dan usulan Sugeno | [a206b20](https://github.com/DickyAndrean07/skripsi/commit/a206b203899b1876227c4addc824a884289974c2) |
+| 6 | Penyusunan status proyek, riwayat ruang kerja, dan agenda verifikasi empat celah prioritas P0 | [Status proyek](status-proyek.md) |
+
+Penyusunan dokumentasi tidak mengubah status persetujuan metode. Lihat [keputusan penelitian](../00-konteks/keputusan.md) untuk dasar akademik setiap perubahan.
