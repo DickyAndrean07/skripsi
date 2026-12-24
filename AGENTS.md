@@ -11,6 +11,7 @@ For every thesis task, follow [session rules](.agents/session.md) before startin
 1. For project work, read [current status](memory/status-proyek.md) and [research decisions](00-konteks/keputusan.md). For a request to continue, check [workspace history](memory/riwayat.md) and the current Git revision. Distinguish proposed tasks from completed ones.
 2. Use [the overview](00-konteks/gambaran-umum.md) to locate relevant context. Read the underlying evidence before changing a claim. The archive preserves earlier alternatives.
 3. Follow [research guidance](.agents/research.md) when drafting, evaluating methods, or managing sources. Follow [the editing workflow](.agents/workflow.md) when changing files. These are repository guides referenced here.
+4. For website design, UI/UX, prototype, animation, or development-skill requests, read the exploratory [website roadmap](09-luaran/rencana-website.md), [UI/UX concept](09-luaran/konsep-ui-ux.md), and [website backlog](memory/backlog-website.md) automatically without asking the user to restate them. Keep “lanjut skripsi” aligned with active research priorities.
 
 ## Preserve the research decisions
 
