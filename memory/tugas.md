@@ -6,6 +6,8 @@
 
 ## Literatur dan referensi
 
+- [ ] [JB-01](jurnal/2026-12-25.md) — Telaah studi panco dan WElo, cek K berdasarkan riwayat, bias margin, manfaat Sugeno dibanding rumus langsung dan evaluasi dengan data terbatas.
+
 - [ ] Prioritaskan pencarian dan telaah literatur Elo Rating System (**TERKONFIRMASI**) serta Fuzzy Sugeno (**DRAF**) sebelum mulai menyusun Bab II.
 - [ ] Periksa kembali relevansi setiap referensi proposal PancoKuy lama (`PK01`–`PK13`) di [indeks referensi](../02-referensi/README.md) terhadap penelitian sekarang.
 

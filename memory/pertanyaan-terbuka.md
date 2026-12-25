@@ -2,6 +2,10 @@
 
 ## Bimbingan kedua
 
+Prioritas [JB-01](jurnal/2026-12-25.md): apakah pengujian responsivitas dan stabilitas dengan simulasi serta uji lapangan terbatas cukup untuk mengevaluasi K adaptif tanpa klaim peningkatan akurasi?
+
+### Alternatif terdahulu — ditunda
+
 Berdasarkan [lembar konsep](../05-bimbingan/02-bimbingan-kedua/lembar-konsep.md) dan [status proyek](status-proyek.md), usulan berikut masih **DRAF**.
 
 - Apakah rekomendasi lawan dengan Fuzzy Sugeno layak menjadi fokus utama judul kedua?

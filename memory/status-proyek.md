@@ -1,6 +1,6 @@
 # Status proyek skripsi
 
-Pembaruan 23 Desember 2026 · Tahap 9.2c · Catatan otomatis
+25 Desember 2026 · [JB-01](jurnal/2026-12-25.md) — Prioritaskan pemeringkatan supermatch. Elo standar sebagai acuan, WElo sebagai calon pembanding, Sugeno K adaptif dua masukan sebagai kandidat **DRAF**. Tunda matchmaking; judul dan metode belum final.
 
 Struktur repositori dan delapan berkas konteks sudah tersedia. Penelitian masih dalam tahap perencanaan. Mulai dari [gambaran umum](../00-konteks/gambaran-umum.md) dan [keputusan penelitian](../00-konteks/keputusan.md). Perubahan ruang kerja tercatat di [riwayat](riwayat.md).
 
